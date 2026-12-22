@@ -1,0 +1,8 @@
+{
+	"required": true,
+	"package": "dev.isotopia.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": ["AbstractFurnaceBlockEntityAccessor", "BlockMixin", "LevelChunkSectionMixin"],
+	"injectors": { "defaultRequire": 1 },
+	"overwrites": { "requireAnnotations": true }
+}

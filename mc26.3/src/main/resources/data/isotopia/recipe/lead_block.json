@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "isotopia:lead_ingot"
+  },
+  "result": {
+    "id": "isotopia:lead_block",
+    "count": 1
+  }
+}

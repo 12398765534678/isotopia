@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:blue_dye",
+    "minecraft:iron_nugget",
+    "minecraft:iron_nugget",
+    "minecraft:glass_bottle"
+  ],
+  "result": {
+    "id": "isotopia:prussian_blue",
+    "count": 2
+  }
+}

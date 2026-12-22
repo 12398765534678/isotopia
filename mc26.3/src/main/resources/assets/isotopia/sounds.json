@@ -1,0 +1,28 @@
+{
+  "item.geiger_counter.click": {
+    "subtitle": "subtitles.isotopia.geiger_click",
+    "sounds": [
+      {
+        "name": "isotopia:geiger/click1",
+        "attenuation_distance": 8
+      },
+      {
+        "name": "isotopia:geiger/click2",
+        "attenuation_distance": 8
+      },
+      {
+        "name": "isotopia:geiger/click3",
+        "attenuation_distance": 8
+      }
+    ]
+  },
+  "block.rtg.fuel": {
+    "subtitle": "subtitles.isotopia.rtg_fuel",
+    "sounds": [
+      {
+        "name": "minecraft:block.iron_trapdoor.close",
+        "type": "event"
+      }
+    ]
+  }
+}

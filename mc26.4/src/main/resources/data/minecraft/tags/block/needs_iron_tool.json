@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "isotopia:uranium_ore",
+    "isotopia:deepslate_uranium_ore",
+    "isotopia:uranium_block"
+  ]
+}

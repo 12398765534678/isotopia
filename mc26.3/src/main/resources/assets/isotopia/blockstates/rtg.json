@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "isotopia:block/rtg"
+    },
+    "active=true": {
+      "model": "isotopia:block/rtg_active"
+    }
+  }
+}

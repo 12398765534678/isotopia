@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "isotopia:uranium_block"
+  ],
+  "result": {
+    "id": "isotopia:uranium_ingot",
+    "count": 9
+  }
+}

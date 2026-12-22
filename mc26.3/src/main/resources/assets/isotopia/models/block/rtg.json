@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "isotopia:block/rtg_top",
+    "bottom": "isotopia:block/rtg_bottom",
+    "side": "isotopia:block/rtg_side"
+  }
+}

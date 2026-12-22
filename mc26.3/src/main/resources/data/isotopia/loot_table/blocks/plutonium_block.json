@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "isotopia:blocks/plutonium_block",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "isotopia:plutonium_block"
+        }
+      ]
+    }
+  ]
+}

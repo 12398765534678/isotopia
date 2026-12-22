@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "cookingtime": 100,
+  "experience": 1.0,
+  "group": "uranium_ingot",
+  "ingredient": "isotopia:raw_uranium",
+  "result": {
+    "id": "isotopia:uranium_ingot"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "isotopia:lead"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "isotopia:lead"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "isotopia:lead"
+      }
+    ]
+  }
+}

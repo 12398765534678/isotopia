@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "isotopia",
+	"version": "${version}",
+	"name": "Isotopia",
+	"description": "Radiation for Minecraft: uranium & lead, a dose model with inverse-square falloff and block shielding, a Geiger counter, lead armor and an RTG.",
+	"authors": ["Isotopia"],
+	"license": "LicenseRef-All-Rights-Reserved",
+	"icon": "assets/isotopia/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["dev.isotopia.Isotopia"],
+		"client": ["dev.isotopia.client.IsotopiaClient"]
+	},
+	"mixins": ["isotopia.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

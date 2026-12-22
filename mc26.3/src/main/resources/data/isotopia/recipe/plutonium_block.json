@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "isotopia:plutonium_ingot"
+  },
+  "result": {
+    "id": "isotopia:plutonium_block",
+    "count": 1
+  }
+}

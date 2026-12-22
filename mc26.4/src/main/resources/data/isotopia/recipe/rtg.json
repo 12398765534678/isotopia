@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LIL",
+    "CUC",
+    "LRL"
+  ],
+  "key": {
+    "L": "isotopia:lead_ingot",
+    "I": "minecraft:iron_ingot",
+    "C": "minecraft:copper_ingot",
+    "U": "isotopia:uranium_ingot",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "isotopia:rtg",
+    "count": 1
+  }
+}

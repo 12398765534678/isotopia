@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "group": "uranium_ingot",
+  "ingredient": "isotopia:deepslate_uranium_ore",
+  "result": {
+    "id": "isotopia:uranium_ingot"
+  }
+}

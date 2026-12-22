@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 2.0,
+  "group": "plutonium_ingot",
+  "ingredient": "isotopia:raw_plutonium",
+  "result": {
+    "id": "isotopia:plutonium_ingot"
+  }
+}

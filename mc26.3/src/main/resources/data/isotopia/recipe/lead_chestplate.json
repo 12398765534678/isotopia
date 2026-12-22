@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "X X",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "isotopia:lead_ingot"
+  },
+  "result": {
+    "id": "isotopia:lead_chestplate",
+    "count": 1
+  }
+}
