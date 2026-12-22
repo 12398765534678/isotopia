@@ -18,4 +18,12 @@ Java 25 gerekir. İlgili klasörde:
 ./gradlew runClientGameTest   # istemci ekran görüntüsü testi (ekran ya da Xvfb gerekir)
 ```
 
+## Klasörler
+
+- `releases/` — yayınlanan jar'lar ve kurulum zip'leri (0.1.0, 0.1.1 → 26.3; 0.2.0 → 26.4)
+- `mc26.4/tools/` — veri (`gen_data.py`), doku/ses (`gen_art.py`) ve el kitabı metni (`guide_text.py`) üreticileri.
+  `mc26.4` klasöründe `python3 tools/<betik>.py` ile çalışır (Pillow gerekir). `gen_data.py` 26.4 cevher yapısını üretir;
+  26.3 için `mc26.3`'teki `ore_lead.json` / `ore_uranium.json` elle korunur.
+- `docs/` — Modrinth ikonu, doku şablonları, indirme sayfası, `docs/modrinth/` altında özet, açıklama ve changelog'lar
+
 Copyright (c) 2026. All rights reserved. Bkz. `LICENSE`.

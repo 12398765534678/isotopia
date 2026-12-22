@@ -1,0 +1,1 @@
+This mod adds realistic radiation to Minecraft: uranium, plutonium and lead ores, a dose system with inverse-square falloff and block shielding, a Geiger counter, lead armor, an RTG generator and an in-game handbook.
